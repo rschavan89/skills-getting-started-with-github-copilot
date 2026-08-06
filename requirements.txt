@@ -1,4 +1,8 @@
-fastapi
-uvicorn
-httpx
-watchfiles
+# Standard dependency ranges for this FastAPI example app.
+# Use these ranges to avoid accidental breaking changes from new major releases.
+# To pin exact versions for production, install in a venv and run: pip freeze > requirements.txt
+
+fastapi>=0.95,<1.0
+uvicorn[standard]>=0.22,<1.0
+httpx>=0.24,<1.0
+watchfiles>=0.19,<1.0
