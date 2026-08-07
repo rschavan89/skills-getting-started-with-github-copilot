@@ -1,3 +1,5 @@
+# Application Name
+Activity Enrollment System - This is simple app for students to view and sign up for extracurricular activities.
 # Mergington High School — Activities API
 
 A small example FastAPI application and static frontend that lets students view and sign up for extracurricular activities. Built as a self-contained learning exercise to demonstrate a minimal Python API with a static JavaScript frontend.
